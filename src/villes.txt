@@ -1,0 +1,219 @@
+FR:Marseille,Lyon,Toulouse
+DE:Munich,Hambourg,Francfort
+ES:Barcelone,Séville,Valence
+IT:Milan,Naples,Turin
+GB:Manchester,Birmingham,Liverpool
+PT:Porto,Braga,Coimbra
+BE:Anvers,Gand,Liège
+CH:Zurich,Genève,Bâle
+NL:Rotterdam,La Haye,Utrecht
+IE:Cork,Galway,Limerick
+AT:Salzbourg,Graz,Innsbruck
+DK:Aarhus,Odense,Aalborg
+SE:Göteborg,Malmö,Uppsala
+NO:Bergen,Trondheim,Stavanger
+FI:Tampere,Turku,Espoo
+IS:Akureyri,Keflavik
+PL:Cracovie,Gdansk,Wroclaw
+CZ:Brno,Ostrava,Pilsen
+SK:Kosice,Nitra,Zilina
+HU:Debrecen,Szeged,Pécs
+RO:Cluj-Napoca,Timisoara,Iasi
+BG:Plovdiv,Varna,Bourgas
+GR:Thessalonique,Patras,Héraklion
+AL:Durrës,Vlora,Shkodër
+HR:Split,Dubrovnik,Rijeka
+SI:Maribor,Celje,Koper
+BA:Banja Luka,Mostar,Tuzla
+RS:Novi Sad,Nis,Subotica
+ME:Budva,Kotor,Niksic
+MK:Bitola,Ohrid,Tetovo
+XK:Prizren,Mitrovica,Peja
+UA:Odessa,Kharkiv,Lviv
+BY:Gomel,Brest,Vitebsk
+MD:Tiraspol,Balti
+LT:Kaunas,Klaipeda,Siauliai
+LV:Daugavpils,Liepaja,Jurmala
+EE:Tartu,Narva,Pärnu
+RU:Saint-Pétersbourg,Novossibirsk,Kazan
+MT:Sliema,Mdina,Birkirkara
+CY:Limassol,Larnaca,Paphos
+TR:Istanbul,Izmir,Antalya
+GE:Batoumi,Koutaïssi
+AM:Gyumri,Vanadzor
+AZ:Gandja,Soumgaït
+SY:Alep,Homs,Lattaquié
+LB:Zahlé,Saïda,Tyr
+JO:Zarqa,Irbid,Aqaba
+IQ:Mossoul,Bassora,Erbil
+IR:Ispahan,Chiraz,Tabriz
+SA:Djeddah,La Mecque,Médine
+YE:Aden,Taëz,Hodeïda
+OM:Salalah,Nizwa,Sohar
+AE:Dubaï,Charjah,Al-Aïn
+KZ:Almaty,Chymkent,Karaganda
+UZ:Samarcande,Boukhara,Khiva
+TM:Turkmenabat,Mary,Dachoguz
+KG:Och,Karakol
+TJ:Khodjent,Kouliab
+AF:Kandahar,Hérat,Jalalabad
+PK:Karachi,Lahore,Peshawar
+IN:Bombay,Calcutta,Bangalore
+BD:Chittagong,Sylhet,Khulna
+NP:Pokhara,Lumbini,Biratnagar
+BT:Paro,Punakha,Phuntsholing
+CN:Shanghai,Canton,Shenzhen
+MN:Erdenet,Darkhan
+JP:Osaka,Kyoto,Yokohama
+KR:Busan,Incheon,Daegu
+KP:Hamhung,Chongjin,Wonsan
+TW:Kaohsiung,Taichung,Tainan
+VN:Hô Chi Minh-Ville,Da Nang,Hué
+LA:Luang Prabang,Paksé,Savannakhet
+KH:Siem Reap,Battambang,Sihanoukville
+TH:Chiang Mai,Phuket,Pattaya
+MM:Rangoun,Mandalay,Bago
+MY:Johor Bahru,Ipoh,Malacca
+ID:Surabaya,Bandung,Denpasar
+PH:Cebu,Davao,Quezon City
+MA:Casablanca,Marrakech,Fès
+DZ:Oran,Constantine,Annaba
+TN:Sfax,Sousse,Bizerte
+LY:Benghazi,Misrata,Syrte
+EG:Alexandrie,Louxor,Assouan
+SD:Port-Soudan,Omdourman,Kassala
+SS:Malakal,Wau
+ET:Dire Dawa,Gondar,Lalibela
+ER:Massaoua,Keren,Assab
+SO:Hargeisa,Kismaayo,Bosaso
+KE:Mombasa,Kisumu,Nakuru
+UG:Entebbe,Jinja,Gulu
+TZ:Dar es Salaam,Arusha,Zanzibar
+RW:Butare,Gisenyi
+BI:Bujumbura,Ngozi
+CD:Lubumbashi,Goma,Kisangani
+CG:Pointe-Noire,Dolisie
+GA:Port-Gentil,Franceville,Lambaréné
+CM:Douala,Garoua,Bafoussam
+CF:Bouar,Bambari
+TD:Moundou,Abéché,Sarh
+NE:Agadez,Zinder,Maradi
+NG:Lagos,Kano,Ibadan
+BJ:Cotonou,Parakou,Abomey
+TG:Kara,Sokodé,Atakpamé
+GH:Kumasi,Tamale,Cape Coast
+CI:Abidjan,Bouaké,Korhogo
+BF:Bobo-Dioulasso,Koudougou
+ML:Tombouctou,Gao,Mopti
+SN:Saint-Louis,Thiès,Ziguinchor
+GM:Serekunda,Brikama
+GN:Kankan,Labé,Nzérékoré
+SL:Bo,Kenema,Makeni
+LR:Buchanan,Gbarnga
+MR:Nouadhibou,Atar,Chinguetti
+CV:Mindelo,Assomada
+AO:Lobito,Benguela,Huambo
+ZM:Livingstone,Ndola,Kitwe
+ZW:Bulawayo,Mutare,Gweru
+MW:Blantyre,Zomba,Mzuzu
+MZ:Beira,Nampula,Pemba
+NA:Swakopmund,Walvis Bay,Lüderitz
+BW:Francistown,Maun
+ZA:Johannesburg,Durban,Port Elizabeth
+MG:Toamasina,Antsirabe,Mahajanga
+US:New York,Los Angeles,Chicago
+CA:Toronto,Montréal,Vancouver
+MX:Guadalajara,Monterrey,Cancún
+GT:Antigua Guatemala,Quetzaltenango
+SV:Santa Ana,San Miguel
+HN:San Pedro Sula,La Ceiba
+NI:León,Granada
+CR:Limón,Alajuela
+PA:Colón,David
+CU:Santiago de Cuba,Trinidad,Varadero
+JM:Montego Bay,Negril,Ocho Rios
+HT:Cap-Haïtien,Jacmel,Gonaïves
+DO:Punta Cana,Santiago de los Caballeros
+TT:San Fernando,Chaguanas
+CO:Medellín,Cali,Carthagène
+VE:Maracaibo,Valencia,Barquisimeto
+EC:Guayaquil,Cuenca
+PE:Cuzco,Arequipa,Trujillo
+BR:Rio de Janeiro,São Paulo,Salvador de Bahia
+BO:Santa Cruz,Cochabamba,Potosí
+PY:Ciudad del Este,Encarnación
+UY:Punta del Este,Salto
+AR:Córdoba,Rosario,Mendoza
+CL:Valparaíso,Concepción,Antofagasta
+AU:Sydney,Melbourne,Brisbane
+NZ:Auckland,Christchurch,Queenstown
+PG:Lae,Mount Hagen
+FJ:Nadi,Lautoka
+02:Saint-Quentin,Soissons
+03:Montluçon,Vichy
+04:Manosque
+05:Briançon
+06:Cannes,Antibes
+07:Annonay,Aubenas
+08:Sedan
+09:Pamiers
+11:Narbonne
+12:Millau
+13:Aix-en-Provence,Arles
+14:Lisieux,Bayeux
+16:Cognac
+17:Saintes,Rochefort
+18:Vierzon
+19:Brive-la-Gaillarde
+21:Beaune
+22:Lannion,Dinan
+24:Bergerac,Sarlat
+25:Montbéliard,Pontarlier
+26:Montélimar
+27:Vernon
+28:Dreux
+29:Brest
+30:Alès
+33:Arcachon,Libourne
+34:Béziers,Sète
+35:Saint-Malo,Fougères
+39:Dole
+40:Dax
+41:Vendôme
+42:Roanne
+44:Saint-Nazaire
+45:Montargis
+47:Marmande
+49:Cholet,Saumur
+50:Cherbourg
+51:Reims,Épernay
+52:Saint-Dizier
+54:Lunéville
+55:Verdun
+56:Lorient
+57:Thionville
+59:Dunkerque,Roubaix
+60:Compiègne
+61:Argentan
+62:Calais,Boulogne-sur-Mer
+64:Bayonne,Biarritz
+65:Lourdes
+68:Mulhouse
+69:Villeurbanne
+71:Chalon-sur-Saône,Le Creusot
+73:Albertville
+74:Annemasse,Chamonix
+76:Le Havre,Dieppe
+77:Meaux,Fontainebleau
+80:Abbeville
+81:Castres
+83:Fréjus,Draguignan
+84:Orange,Carpentras
+85:Les Sables-d’Olonne
+86:Châtellerault
+88:Saint-Dié-des-Vosges
+89:Sens
+971:Pointe-à-Pitre
+973:Kourou
+LK:Colombo,Kandy,Galle
+GQ:Bata

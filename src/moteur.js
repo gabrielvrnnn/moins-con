@@ -3,18 +3,27 @@ let SU=store.get('su',{}),RT=store.get('rate',{}),XP=store.get('xp',0);
 const TITRES=['Tout neuf','Curieux','Dégourdi','Éveillé','Sur la bonne voie','Pas si con','Presque malin','Malin','Très malin','Calé','Incollable du quartier','Terreur des quiz','Tête bien pleine','Professeur','Encyclopédie','Puits de science','Légende','Moins con que tout le monde'];
 const palier=n=>Math.round(12*Math.pow(n-1,1.55)),niveau=()=>{let n=1;while(XP>=palier(n+1))n++;return n},titre=()=>TITRES[Math.min(niveau()-1,TITRES.length-1)];
 const aRevoir=()=>Object.keys(RT).filter(k=>RT[k].d<=jour()&&Q(k));
+// acquis = réussi SUR fois d'affilée ; une erreur (ou « j'ai deviné ») remet à zéro
+const SUR=3,acquis=k=>(SU[k]||0)>=SUR,encours=k=>SU[k]>0&&SU[k]<SUR;let VUS=store.get('recents',[]);
+const garde=()=>{store.set('su',SU);store.set('rate',RT);store.set('xp',XP);store.set('recents',VUS)};
 function note_(k,ok){
-  if(ok){SU[k]=Math.min(9,(SU[k]||0)+1);XP++;const r=RT[k];if(r&&r.d<=jour()){if(r.n)delete RT[k];else RT[k]={n:1,d:jour()+2}}}
+  VUS=[k,...VUS.filter(x=>x!==k)].slice(0,40);
+  if(ok){SU[k]=Math.min(9,(SU[k]||0)+1);XP++;const r=RT[k];if(r){if(acquis(k))delete RT[k];else if(r.d<=jour())r.d=jour()+SU[k]}}
   else{delete SU[k];RT[k]={n:0,d:jour()}}
-  store.set('su',SU);store.set('rate',RT);store.set('xp',XP)}
+  garde()}
+const devine=k=>{delete SU[k];RT[k]={n:0,d:jour()};XP=Math.max(0,XP-1);garde()};
 const record=(g,v)=>{const a=store.get('rec_'+g,0);if(v>a){store.set('rec_'+g,v);return true}return false},best=g=>store.get('rec_'+g,0);
 /* ---------- questions ---------- */
 const G={};
 const Q=k=>{const i=k.indexOf(':'),g=G[k.slice(0,i)];return g&&g.q&&g.ids.includes(k.slice(i+1))};
 const fais=k=>{const i=k.indexOf(':'),g=k.slice(0,i),q=G[g].q(k.slice(i+1));q.k=k;q.g=g;return q};
-// d'abord ce qu'on n'a jamais vu ou qu'on a raté, et le plus connu avant le plus rare
-function tirage(g,n){const o=G[g],s=id=>{const k=g+':'+id;return(SU[k]||0)*2+(o.niv?o.niv(id)*1.3:0)+(RT[k]&&RT[k].d<=jour()?-1.2:0)+Math.random()*2.6};
-  return[...o.ids].map(id=>[s(id),id]).sort((a,b)=>a[0]-b[0]).slice(0,n).map(x=>g+':'+x[1])}
+// une série mélange des ratés, des questions en cours, du nouveau, et de temps en temps un acquis pour vérifier
+function tirage(g,n){const o=G[g],R_=[],E=[],N=[],A=[];
+  for(const id of melange(o.ids)){const k=g+':'+id,rec=VUS.includes(k);if(rec)A.push([1,k]);else if(RT[k]&&RT[k].d<=jour())R_.push(k);else if(encours(k))E.push(k);else if(acquis(k))A.push([0,k]);else N.push([(o.niv?o.niv(id)*.6:0)+Math.random()*2,k])}
+  N.sort((a,b)=>a[0]-b[0]);A.sort((a,b)=>a[0]-b[0]);const L=[];
+  L.push(...R_.splice(0,Math.round(n*.3)),...E.splice(0,Math.round(n*.4)));if(n>=8&&A[0]&&!A[0][0])L.push(A.shift()[1]);
+  L.push(...N.splice(0,Math.max(0,n-L.length)).map(x=>x[1]));for(const X of[E,R_,A.map(x=>x[1])])L.push(...X.splice(0,Math.max(0,n-L.length)));
+  return melange(L)}
 const MELANGE=()=>Object.keys(G).filter(g=>G[g].q&&!G[g].seul);
 function varie(n){const L=[];while(L.length<n)L.push(...melange(MELANGE()));const V={};return L.slice(0,n).map(g=>{V[g]=V[g]||tirage(g,5);return V[g].shift()})}
 /* ---------- écran de jeu ---------- */
@@ -24,9 +33,11 @@ const teint={mo:['#ffe9cf','#ffdcae'],pa:['#ffe3ec','#ffcfdf'],vi:['#c5eef0','#a
 function scene(cat){const c=teint[cat]||teint.vr;$('stage').style.background=`radial-gradient(circle at 20px 20px,${c[1]} 9px,transparent 9.5px) 0 0/80px 112px,radial-gradient(circle at 20px 20px,${c[1]} 9px,transparent 9.5px) 40px 56px/80px 112px,${c[0]}`}
 function ecran(id){for(const s of['menu','perso','game','progres'])$(s).classList.toggle('on',s===id)}
 const BRAVO=['Bien vu !','Exact !','Oui !','Bien joué !','Facile !','Pas mal !'],ZUT=['Raté !','Eh non !','Aïe !','Presque !','Dommage !'];
-function savoir(ok,txt,cb,tag){pied.innerHTML='';const d=el_('div','savoir '+(ok?'ok':'ko'),`<b>${tag||pick(ok?BRAVO:ZUT)}</b><p>${txt||''}</p><small>Touche pour continuer</small>`);pied.append(d);let t=Date.now();
+function savoir(ok,txt,cb,tag,k,sur){pied.innerHTML='';const n=k?Math.min(SUR,SU[k]||0):0,d=el_('div','savoir '+(ok?'ok':'ko'),`<b>${tag||pick(ok?BRAVO:ZUT)}</b><p>${txt||''}</p>${k?`<div class="pts">${[0,1,2].map(i=>`<i class="${i<n?'on':''}"></i>`).join('')}<span>${n>=SUR?'Acquis !':ok?`${n} fois sur ${SUR}`:'On repart de zéro'}</span></div>`:''}<small>Touche pour continuer</small>`);
+  if(k&&ok&&!sur){const b=el_('button','hasard','J’ai deviné');b.onclick=()=>{devine(k);tic();b.remove();d.querySelectorAll('.pts i').forEach(i=>i.className='');d.querySelector('.pts span').textContent='Pas compté, elle reviendra'};d.querySelector('.pts').append(b)}
+  pied.append(d);let t=Date.now();
   suite=()=>{if(Date.now()-t<320)return;suite=null;pied.innerHTML='';cb()}}
-$('stage').addEventListener('click',()=>{if(suite&&!$('over').classList.contains('on')){const s=suite;s()}},true);
+$('stage').addEventListener('click',e=>{if(e.target.closest('.hasard'))return;if(suite&&!$('over').classList.contains('on')){const s=suite;s()}},true);
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&suite&&$('game').classList.contains('on')){e.preventDefault();suite()}});
 // série de questions : liste de clés, puis bilan
 function serie(o){
@@ -35,7 +46,7 @@ function serie(o){
   const pas=()=>{if(P.i>=P.L.length)return bilan();const q=fais(P.L[P.i]),moi=P;scene(G[q.g].cat);if(!o.chrono)barre(`${P.i+1}<i>/${P.L.length}</i>`,o.nom||G[q.g].n);
     nettoie();hote.innerHTML='';hote.className='t-'+q.type;hote.scrollTop=0;
     REND[q.type](q,hote,(ok,r={})=>{if(P!==moi)return;nettoie();note_(q.k,ok);if(ok){P.bons++;good()}else{P.ratees.push(q);bad()}P.pts+=r.pts!=null?r.pts:ok?1:0;P.i++;
-      if(o.pas)o.pas(q,ok,r);savoir(ok,r.fact!=null?r.fact:q.fact,()=>P===moi&&P.pas(),r.tag)})};
+      if(o.pas)o.pas(q,ok,r);savoir(ok,r.fact!=null?r.fact:q.fact,()=>P===moi&&P.pas(),r.tag,q.k,q.type==='ecrit')})};
   P.pas=pas;pas()}
 const phrase=r=>r>=1?'Sans faute !':r>=.8?'Très bien !':r>=.6?'Pas mal du tout':r>=.4?'Ça vient':'On retient et on revient';
 function bilan(){
@@ -58,6 +69,16 @@ REND.qcm=(q,h,fini_)=>{
   if(q.vis){const v=el_('div','vis '+(q.vc||''),q.vis);h.append(v)}
   h.append(el_('div','quest'+(q.vis?'':' seule'),q.q));
   options(q.op,h,(ok)=>{if(q.apres)q.apres(h);fini_(ok)},q.oc||'')};
+// la dernière marche : écrire la réponse soi-même
+const net=s=>s.toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim().replace(/^(les?|la|l|the) /,'').replace(/\bst\b/g,'saint').replace(/\bste\b/g,'sainte').replace(/ /g,'');
+const ecart=(a,b)=>{let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]!==b[j-1]));p=c}return p[b.length]};
+const juste=(r,bons,autres)=>{const x=net(r);if(!x)return false;const B=bons.map(net);if(B.includes(x))return true;if(autres.some(a=>net(a)===x))return false;return B.some(b=>ecart(x,b)<=(b.length>=13?3:b.length>=8?2:b.length>=5?1:0))};
+REND.ecrit=(q,h,fini_)=>{
+  if(q.vis)h.append(el_('div','vis '+(q.vc||''),q.vis));h.append(el_('div','quest'+(q.vis?'':' seule'),q.q));
+  const i=el_('input','saisie');i.placeholder='Écris ta réponse';for(const[a,v]of[['autocomplete','off'],['autocorrect','off'],['autocapitalize','words'],['spellcheck','false'],['enterkeyhint','done'],['aria-label','Ta réponse']])i.setAttribute(a,v);
+  const d=el_('div','opts'),a=el_('button','opt','Je sais pas'),b=el_('button','opt jaune','Valider');d.append(a,b);h.append(i,d);let f=0;
+  const rep=v=>{if(f)return;f=1;const ok=v!==null&&juste(v,q.bons,q.autres);i.blur();i.disabled=true;i.classList.add(ok?'bon':'non');if(ok)i.value=q.bons[0];d.remove();scrollTo(0,0);fini_(ok)};
+  a.onclick=()=>rep(null);b.onclick=()=>i.value.trim()?rep(i.value):i.focus();i.onkeydown=e=>{e.stopPropagation();if(e.key==='Enter'&&i.value.trim())rep(i.value)};if(matchMedia('(hover:hover)').matches)i.focus()};
 REND.vf=(q,h,fini_)=>{
   const c=el_('div','vfc',`<div class="vfh">${q.vis}</div><p>${q.q}</p><small>Glisse à gauche ou à droite</small>`),z=el_('div','vfz');z.append(c);h.append(z);
   const d=el_('div','opts'),bs=[['Faux',0],['Vrai',1]].map(([t,v])=>{const b=el_('button','opt '+(v?'vert':'rouge'),t);b.onclick=()=>rep(v);d.append(b);return b});h.append(d);

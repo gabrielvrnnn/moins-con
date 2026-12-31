@@ -28,9 +28,9 @@ const VG={
  asc:()=>rc(0,0,171,112,'#7cc8f5')+vol('M10,112L70,26L96,62L112,42L164,112Z','#8b5cf0','#5f35bd',-8,-4,4)+`<path d="M70 26L54 49L66 46L74 54L84 46Z" fill="#fff" ${st(3)}/>`+lg('M70,26V6',4)+`<path d="M71 5L92 11L71 18Z" fill="#f2494f" ${st(3)}/>`};
 const vig=id=>`<svg viewBox="0 0 171 108">${VG[id]()}</svg>`;
 /* ---------- menu ---------- */
-const connus=g=>G[g].ids?G[g].ids.filter(i=>SU[g+':'+i]).length:0,COLL=['drap','cap','carte','sil','dep','peins','roi','corps','ciel','elem','betes','tab','notes','mot','expr'];
-const pastille=g=>COLL.includes(g)?(connus(g)?connus(g)+'/'+G[g].ids.length:''):best(g)?String(best(g)):'';
-const theme=cat=>{let a=0,b=0;for(const g of RAY.find(r=>r[0]===cat)[3])if(G[g].ids){a+=connus(g);b+=G[g].ids.length}else{const mx={frise:9,vieux:12,plus:12,paires:15,voyage:10}[g];a+=Math.min(1,best(g)/mx)*30;b+=30}return a/b};
+const connus=g=>G[g].ids?G[g].ids.filter(i=>acquis(g+':'+i)).length:0,vus_=g=>G[g].ids.some(i=>SU[g+':'+i]||RT[g+':'+i]),COLL=['drap','cap','carte','sil','dep','peins','roi','corps','ciel','elem','betes','tab','notes','mot','expr'];
+const pastille=g=>COLL.includes(g)?(vus_(g)?connus(g)+'/'+G[g].ids.length:''):best(g)?String(best(g)):'';
+const theme=cat=>{let a=0,e=0,b=0;for(const g of RAY.find(r=>r[0]===cat)[3])if(G[g].ids){a+=connus(g);e+=G[g].ids.filter(i=>encours(g+':'+i)).length;b+=G[g].ids.length}return{a,e,b}};
 const duJour=()=>{const j=store.get('jour',{});return j},serieJ=()=>{const j=duJour();return j.d>=jour()-1?j.s||0:0};
 let cartes=null;
 function menu(){
@@ -56,7 +56,7 @@ function ratés(){tic();const L=melange(aRevoir()).slice(0,10);if(!L.length){ecr
   serie({nom:'Mes ratés',L,fin:()=>{const n=aRevoir().length;return n?`Encore ${n} à revoir.`:'Tout est revu !'}});P.recommence=ratés}
 /* ---------- progrès ---------- */
 function progres(){tic();ecran('progres');const n=niveau(),a=palier(n),b=palier(n+1),CO={mo:'#58c25f',pa:'#ff9240',vi:'#3b74f2',ar:'#ff6fa8',vr:'#8b5cf0'},r=aRevoir();
-  $('pg').innerHTML=`<div class="ph"><h2>NIVEAU ${n}</h2><svg viewBox="-160 -195 320 325">${visage({...JO[0],m:'malin'},0,{corps:1})}</svg><span class="px p0">${titre()}</span></div><div class="pc"><p>${XP} bonne${XP>1?'s':''} réponse${XP>1?'s':''} en tout. Encore ${b-XP} pour le niveau ${n+1}.</p>${[['',(XP-a)/(b-a),'#ffc93c','Vers le niveau '+(n+1)],...RAY.map(x=>[x[0],theme(x[0]),CO[x[0]],x[1]])].map(([,p,c,t])=>`<div class="jg"><b>${t}</b><em>${Math.floor(p*100)} %</em><div><i style="width:${Math.max(p*100,p?4:0)}%;background:${c}"></i></div></div>`).join('')}<div class="arev"><b>À revoir : ${r.length}</b>${r.slice(0,4).map(k=>{const q=fais(k);return q.bilan?`<span>${q.bilan}</span>`:''}).join('')||'<span>Rien pour l’instant.</span>'}</div></div>`;$('progres').scrollTop=0}
+  $('pg').innerHTML=`<div class="ph"><h2>NIVEAU ${n}</h2><svg viewBox="-160 -195 320 325">${visage({...JO[0],m:'malin'},0,{corps:1})}</svg><span class="px p0">${titre()}</span></div><div class="pc"><p>${XP} bonne${XP>1?'s':''} réponse${XP>1?'s':''} en tout. Encore ${b-XP} pour le niveau ${n+1}.</p><div class="jg"><b>Vers le niveau ${n+1}</b><em>${Math.floor((XP-a)/(b-a)*100)} %</em><div><i style="width:${(XP-a)/(b-a)*100}%;background:#ffc93c"></i></div></div><p class="regle">Une question est acquise quand tu la réussis 3 fois d’affilée. Une erreur, et on repart de zéro.</p>${RAY.map(x=>{const t=theme(x[0]);return`<div class="jg"><b>${x[1]}</b><em>${t.a} acquise${t.a>1?'s':''} sur ${t.b}</em><div><i style="width:${t.a/t.b*100}%;background:${CO[x[0]]}"></i><i class="ec" style="width:${t.e/t.b*100}%;background:${CO[x[0]]}"></i></div>${t.e?`<small>${t.e} en cours</small>`:''}</div>`}).join('')}<div class="arev"><b>À revoir : ${r.length}</b>${r.slice(0,4).map(k=>{const q=fais(k);return q.bilan?`<span>${q.bilan}</span>`:''}).join('')||'<span>Rien pour l’instant.</span>'}</div></div>`;$('progres').scrollTop=0}
 $('pgm').onclick=menu;$('pgr').onclick=ratés;
 /* ---------- ta tête ---------- */
 function perso(){ecran('perso');$('perso').scrollTop=0;$('nom0').value=JO[0].n;majPerso()}
