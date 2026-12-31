@@ -1,0 +1,197 @@
+FR|la France|Paris|E|1|Avec l’outre-mer, elle couvre 12 fuseaux horaires : record du monde.
+DE|l’Allemagne|Berlin|E|1|On y compte plus de 3 000 sortes de pain.
+ES|l’Espagne|Madrid|E|1|Son hymne national n’a pas de paroles officielles.
+IT|l’Italie|Rome|E|1|C’est le pays qui a le plus de sites classés à l’Unesco.
+GB|le Royaume-Uni|Londres|E|1|Ses timbres sont les seuls au monde à ne pas porter le nom du pays.
+PT|le Portugal|Lisbonne|E|1|Il produit environ la moitié du liège mondial.
+BE|la Belgique|Bruxelles|E|1|En 2010-2011, elle est restée 541 jours sans vrai gouvernement.
+CH|la Suisse|Berne|E|1|Son drapeau est carré, comme celui du Vatican. Ici il est élargi pour l’affichage.
+NL|les Pays-Bas|Amsterdam|E|1|Environ un quart du pays est sous le niveau de la mer.
+LU|le Luxembourg|Luxembourg|E|2|Depuis 2020, tous les transports publics y sont gratuits.
+IE|l’Irlande|Dublin|E|1|Son emblème officiel est une harpe, pas un trèfle.
+AT|l’Autriche|Vienne|E|1|Le croissant descend du kipferl, une pâtisserie de Vienne.
+DK|le Danemark|Copenhague|E|1|Son drapeau est le plus ancien encore utilisé par un pays.
+SE|la Suède|Stockholm|E|1|En 1967, toute la Suède est passée de la conduite à gauche à la conduite à droite en une nuit.
+NO|la Norvège|Oslo|E|1|Dans son drapeau, on peut découper ceux de la France, des Pays-Bas ou de la Pologne.
+FI|la Finlande|Helsinki|E|1|Elle compte plus de 2 millions de saunas pour 5,6 millions d’habitants.
+IS|l’Islande|Reykjavik|E|1|Les moustiques en étaient absents jusqu’en 2025, où trois ont été trouvés.
+PL|la Pologne|Varsovie|E|1|Marie Curie a nommé le polonium en hommage à son pays natal.
+CZ|la Tchéquie|Prague|E|2|C’est le pays où l’on boit le plus de bière par habitant.
+SK|la Slovaquie|Bratislava|E|2|Sa capitale touche deux autres pays : l’Autriche et la Hongrie.
+HU|la Hongrie|Budapest|E|2|Le Rubik’s Cube et le stylo à bille ont été inventés par des Hongrois.
+RO|la Roumanie|Bucarest|E|2|Son Palais du Parlement est le bâtiment administratif civil le plus lourd du monde.
+BG|la Bulgarie|Sofia|E|2|Hocher la tête de haut en bas peut y vouloir dire non.
+GR|la Grèce|Athènes|E|1|Elle compte environ 6 000 îles et îlots, dont un peu plus de 200 habités.
+AL|l’Albanie|Tirana|E|2|On y trouve plus de 170 000 bunkers construits sous la dictature d’Enver Hoxha.
+HR|la Croatie|Zagreb|E|2|La cravate vient de là : le mot descend de « croate ».
+SI|la Slovénie|Ljubljana|E|2|Près de 60 % du pays est couvert de forêts.
+BA|la Bosnie-Herzégovine|Sarajevo|E|2|Elle n’a qu’une vingtaine de kilomètres de côte.
+RS|la Serbie|Belgrade|E|2|Le mot « vampire » nous vient du serbe.
+ME|le Monténégro|Podgorica|E|3|Son nom veut dire « montagne noire ».
+MK|la Macédoine du Nord|Skopje|E|3|Elle a ajouté « du Nord » à son nom en 2019, après un accord avec la Grèce.
+XK|le Kosovo|Pristina|E|3|Son drapeau montre la forme du pays, comme celui de Chypre.
+UA|l’Ukraine|Kiev|E|1|Son drapeau évoque le ciel bleu au-dessus des champs de blé.
+BY|la Biélorussie|Minsk|E|2|Elle partage avec la Pologne la forêt de Białowieża, où vivent des bisons sauvages.
+MD|la Moldavie|Chisinau|E|3|Une de ses caves à vin, Mileștii Mici, s’étend sur environ 200 km de galeries.
+LT|la Lituanie|Vilnius|E|2|Au XVe siècle, elle était l’un des plus grands pays d’Europe.
+LV|la Lettonie|Riga|E|2|Son drapeau est l’un des plus anciens d’Europe : on en parle dès le XIIIe siècle.
+EE|l’Estonie|Tallinn|E|2|On y vote par Internet aux législatives depuis 2007.
+RU|la Russie|Moscou|E|1|Elle s’étale sur 11 fuseaux horaires d’affilée.
+MT|Malte|La Valette|E|2|Sa langue descend de l’arabe mais s’écrit avec notre alphabet.
+CY|Chypre|Nicosie|S|2|Sa capitale est coupée en deux depuis 1974 par une zone tampon de l’ONU.
+AD|Andorre|Andorre-la-Vieille|E|2|L’un de ses deux chefs d’État est le président français.
+MC|Monaco|Monaco|E|1|Il est plus petit que Central Park, à New York.
+SM|Saint-Marin|Saint-Marin|E|2|C’est l’une des plus vieilles républiques du monde. Tradition : fondée en 301.
+VA|le Vatican|Cité du Vatican|E|1|C’est le plus petit pays du monde : 0,44 km².
+LI|le Liechtenstein|Vaduz|E|3|En 1936, il a découvert aux JO qu’il avait le même drapeau qu’Haïti. Il a ajouté une couronne.
+TR|la Turquie|Ankara|S|1|Istanbul est à cheval sur deux continents.
+GE|la Géorgie|Tbilissi|S|2|On y fait du vin depuis environ 8 000 ans.
+AM|l’Arménie|Erevan|S|2|Premier pays à avoir adopté le christianisme comme religion d’État, vers 301.
+AZ|l’Azerbaïdjan|Bakou|S|2|Sa capitale est sous le niveau de la mer, à environ -28 m.
+SY|la Syrie|Damas|S|2|Damas est l’une des plus vieilles villes habitées sans interruption.
+LB|le Liban|Beyrouth|S|1|L’arbre de son drapeau est un cèdre.
+IL|Israël|Jérusalem|S|1|La mer Morte, à sa frontière, est à plus de 400 m sous le niveau de la mer.
+PS|la Palestine|Ramallah|S|2|Jéricho est l’une des plus anciennes villes du monde.
+JO|la Jordanie|Amman|S|2|Petra, sa cité taillée dans la roche, a servi de décor à Indiana Jones.
+IQ|l’Irak|Bagdad|S|1|C’est là, à Sumer, qu’est née l’une des toutes premières écritures.
+IR|l’Iran|Téhéran|S|1|Il s’appelait la Perse pour les Occidentaux jusqu’en 1935.
+SA|l’Arabie saoudite|Riyad|S|1|C’est le plus grand pays du monde sans aucun fleuve permanent.
+YE|le Yémen|Sanaa|S|2|Le café moka doit son nom à Mocha, un port yéménite.
+OM|Oman|Mascate|S|2|C’est l’un des grands producteurs historiques d’encens.
+AE|les Émirats arabes unis|Abou Dabi|S|1|Dubaï n’en est pas la capitale. C’est un des sept émirats.
+QA|le Qatar|Doha|S|1|Son drapeau est le seul au monde plus de deux fois plus long que haut.
+BH|Bahreïn|Manama|S|3|C’est un archipel relié à l’Arabie saoudite par un pont de 25 km.
+KW|le Koweït|Koweït|S|2|Son dinar est la monnaie qui vaut le plus cher au monde.
+KZ|le Kazakhstan|Astana|S|2|C’est le plus grand pays du monde sans accès à l’océan.
+UZ|l’Ouzbékistan|Tachkent|S|3|C’est l’un des deux seuls pays entourés uniquement de pays sans accès à l’océan.
+TM|le Turkménistan|Achgabat|S|3|Un cratère de gaz y brûle depuis des décennies : la « porte de l’enfer ». Il s’éteint peu à peu.
+KG|le Kirghizistan|Bichkek|S|3|Le soleil de son drapeau contient le toit d’une yourte, vu de l’intérieur.
+TJ|le Tadjikistan|Douchanbé|S|3|Le nom de sa capitale veut dire « lundi », à cause de son marché du lundi.
+AF|l’Afghanistan|Kaboul|S|1|Le drapeau montré est celui de la République, encore utilisé à l’ONU.
+PK|le Pakistan|Islamabad|S|1|Le K2, deuxième sommet du monde, est à sa frontière avec la Chine.
+IN|l’Inde|New Delhi|S|1|C’est le pays le plus peuplé du monde depuis 2023.
+BD|le Bangladesh|Dacca|S|2|Le rond rouge de son drapeau est décalé pour paraître centré quand il flotte.
+LK|le Sri Lanka|Sri Jayewardenepura Kotte|S|3|Il s’appelait Ceylan, d’où le thé de Ceylan. Colombo n’est que la plus grande ville.
+NP|le Népal|Katmandou|S|1|C’est le seul drapeau de pays qui n’est pas un rectangle.
+BT|le Bhoutan|Thimphou|S|3|Il mesure le « bonheur national brut » de ses habitants.
+MV|les Maldives|Malé|S|2|C’est le pays le plus plat du monde : environ 1,50 m d’altitude moyenne.
+CN|la Chine|Pékin|S|1|Elle n’a qu’un seul fuseau horaire, alors qu’elle en couvre cinq.
+MN|la Mongolie|Oulan-Bator|S|2|C’est l’un des pays les moins peuplés au km² : environ 2 habitants.
+JP|le Japon|Tokyo|S|1|Il compte plus de 14 000 îles, depuis un recomptage en 2023.
+KR|la Corée du Sud|Séoul|S|1|Jusqu’en 2023, les bébés y avaient un an dès la naissance.
+KP|la Corée du Nord|Pyongyang|S|1|Son calendrier officiel a longtemps compté les années depuis la naissance de Kim Il-sung, en 1912.
+TW|Taïwan|Taipei|S|2|Ses camions-poubelles passent en jouant de la musique classique.
+VN|le Viêt Nam|Hanoï|S|1|C’est le deuxième producteur de café du monde, derrière le Brésil.
+LA|le Laos|Vientiane|S|2|C’est le seul pays d’Asie du Sud-Est sans accès à la mer.
+KH|le Cambodge|Phnom Penh|S|2|Son drapeau montre un bâtiment célèbre : Angkor Vat.
+TH|la Thaïlande|Bangkok|S|1|Jusqu’en 1916, son drapeau était un éléphant blanc sur fond rouge.
+MM|la Birmanie|Naypyidaw|S|3|Sa capitale a été construite de zéro dans les années 2000.
+MY|la Malaisie|Kuala Lumpur|S|2|Son roi change tous les cinq ans : neuf sultans se relaient.
+SG|Singapour|Singapour|S|1|La vente de chewing-gum y est interdite depuis 1992.
+ID|l’Indonésie|Jakarta|S|1|Elle compte plus de 17 000 îles.
+BN|le Brunei|Bandar Seri Begawan|S|3|Son sultan est l’un des derniers monarques absolus du monde.
+PH|les Philippines|Manille|S|2|En temps de guerre, son drapeau se hisse à l’envers, le rouge en haut.
+TL|le Timor oriental|Dili|S|3|C’est le premier pays né au XXIe siècle, en 2002.
+MA|le Maroc|Rabat|A|1|L’université Al Quaraouiyine, à Fès, remonte à l’an 859.
+DZ|l’Algérie|Alger|A|1|C’est le plus grand pays d’Afrique depuis la séparation des deux Soudans.
+TN|la Tunisie|Tunis|A|1|C’est le pays le plus au nord d’Afrique.
+LY|la Libye|Tripoli|A|2|De 1977 à 2011, son drapeau était entièrement vert, sans aucun dessin.
+EG|l’Égypte|Le Caire|A|1|Le Soudan a plus de pyramides qu’elle.
+SD|le Soudan|Khartoum|A|2|Le Nil blanc et le Nil bleu se rejoignent dans sa capitale.
+SS|le Soudan du Sud|Djouba|A|3|C’est le plus jeune pays reconnu par l’ONU : 2011.
+ET|l’Éthiopie|Addis-Abeba|A|2|Son calendrier a 13 mois et environ 7 ans de retard sur le nôtre.
+ER|l’Érythrée|Asmara|A|3|Sa capitale est classée à l’Unesco pour son architecture moderne.
+DJ|Djibouti|Djibouti|A|3|Le lac Assal, le point le plus bas d’Afrique, est à environ -155 m.
+SO|la Somalie|Mogadiscio|A|2|C’est l’un des pays qui comptent le plus de dromadaires.
+KE|le Kenya|Nairobi|A|1|Un parc national avec des lions se trouve juste à côté de sa capitale.
+UG|l’Ouganda|Kampala|A|2|L’oiseau de son drapeau est une grue royale.
+TZ|la Tanzanie|Dodoma|A|2|Le Kilimandjaro, plus haut sommet d’Afrique, est chez elle.
+RW|le Rwanda|Kigali|A|2|Les sacs plastiques y sont interdits depuis 2008.
+BI|le Burundi|Gitega|A|3|Il a changé de capitale en 2019. Avant, c’était Bujumbura.
+CD|la République démocratique du Congo|Kinshasa|A|2|Kinshasa et Brazzaville, deux capitales, se font face de chaque côté du fleuve.
+CG|la République du Congo|Brazzaville|A|2|Sa capitale porte le nom de l’explorateur Pierre Savorgnan de Brazza.
+GA|le Gabon|Libreville|A|2|La forêt couvre plus de 85 % du pays.
+GQ|la Guinée équatoriale|Ciudad de la Paz|A|3|C’est le seul pays d’Afrique où l’espagnol est langue officielle. Malabo était la capitale jusqu’en 2026.
+CM|le Cameroun|Yaoundé|A|1|Son nom vient du portugais « camarões », les crevettes.
+CF|la République centrafricaine|Bangui|A|2|En 1977, Bokassa s’y est fait sacrer empereur, comme Napoléon.
+TD|le Tchad|N’Djaména|A|2|Son drapeau est presque identique à celui de la Roumanie.
+NE|le Niger|Niamey|A|2|Il porte le nom d’un fleuve, comme son voisin le Nigeria.
+NG|le Nigeria|Abuja|A|1|C’est le pays le plus peuplé d’Afrique.
+BJ|le Bénin|Porto-Novo|A|2|C’est le berceau du vaudou.
+TG|le Togo|Lomé|A|2|Sa capitale est collée à la frontière du Ghana.
+GH|le Ghana|Accra|A|2|Avant son indépendance, en 1957, il s’appelait la Côte-de-l’Or.
+CI|la Côte d’Ivoire|Yamoussoukro|A|1|C’est le premier producteur mondial de cacao.
+BF|le Burkina Faso|Ouagadougou|A|2|Son nom veut dire « pays des hommes intègres ».
+ML|le Mali|Bamako|A|1|Mansa Moussa, un de ses empereurs, aurait été l’homme le plus riche de l’histoire.
+SN|le Sénégal|Dakar|A|1|C’est l’arrivée historique du rallye Paris-Dakar.
+GM|la Gambie|Banjul|A|3|Presque entièrement entourée par le Sénégal, elle suit un fleuve.
+GN|la Guinée|Conakry|A|2|Elle a les plus grandes réserves connues de bauxite, qui donne l’aluminium.
+GW|la Guinée-Bissau|Bissau|A|3|On y parle portugais, comme au Cap-Vert.
+SL|la Sierra Leone|Freetown|A|3|Son nom veut dire « montagne de la lionne ».
+LR|le Liberia|Monrovia|A|2|Fondé pour d’anciens esclaves américains, d’où son drapeau étoilé.
+MR|la Mauritanie|Nouakchott|A|2|Un de ses trains de minerai fait plus de 2 km de long.
+CV|le Cap-Vert|Praia|A|2|C’est le pays de la chanteuse Cesária Évora, née sur l’île de São Vicente.
+AO|l’Angola|Luanda|A|2|Il a un bout de territoire séparé du reste : le Cabinda.
+ZM|la Zambie|Lusaka|A|2|Elle partage les chutes Victoria avec le Zimbabwe.
+ZW|le Zimbabwe|Harare|A|2|En 2009, sa banque a imprimé un billet de 100 000 milliards de dollars.
+MW|le Malawi|Lilongwe|A|3|Son lac abrite plus d’espèces de poissons que tout autre lac.
+MZ|le Mozambique|Maputo|A|2|C’est le seul drapeau de pays avec une kalachnikov moderne.
+NA|la Namibie|Windhoek|A|2|Son désert, le Namib, est l’un des plus vieux du monde.
+BW|le Botswana|Gaborone|A|2|C’est le pays qui a le plus d’éléphants.
+ZA|l’Afrique du Sud|Pretoria|A|1|Elle a trois capitales : Pretoria, Le Cap et Bloemfontein.
+LS|le Lesotho|Maseru|A|3|Il est entièrement entouré par l’Afrique du Sud.
+SZ|l’Eswatini|Mbabane|A|3|Il s’appelait Swaziland jusqu’en 2018.
+MG|Madagascar|Antananarivo|A|1|Les lémuriens viennent de là : on n’en trouve presque nulle part ailleurs à l’état sauvage.
+MU|Maurice|Port-Louis|A|2|C’est l’île du dodo, disparu au XVIIe siècle.
+SC|les Seychelles|Victoria|A|2|On y trouve la plus grosse graine du monde : le coco de mer.
+KM|les Comores|Moroni|A|3|On y vit sur trois îles. La quatrième, Mayotte, est restée française.
+ST|Sao Tomé-et-Principe|São Tomé|A|3|L’équateur passe par un de ses îlots.
+US|les États-Unis|Washington|N|1|Les 50 étoiles sont les États, les 13 bandes sont les colonies d’origine.
+CA|le Canada|Ottawa|N|1|C’est le pays qui a le plus de lacs au monde : près de 880 000 de plus de 10 hectares.
+MX|le Mexique|Mexico|N|1|Mexico est bâtie sur un ancien lac, le lac Texcoco, et s’enfonce chaque année.
+GT|le Guatemala|Guatemala|N|2|Son oiseau national, le quetzal, donne aussi son nom à la monnaie.
+BZ|le Belize|Belmopan|N|3|C’est le seul pays d’Amérique centrale où l’anglais est langue officielle.
+SV|le Salvador|San Salvador|N|2|Premier pays à faire du bitcoin une monnaie légale, en 2021.
+HN|le Honduras|Tegucigalpa|N|2|Une pluie de poissons y est racontée chaque année, à Yoro.
+NI|le Nicaragua|Managua|N|2|Avec la Dominique, c’est l’un des rares drapeaux avec du violet.
+CR|le Costa Rica|San José|N|2|Il n’a plus d’armée depuis 1948.
+PA|le Panama|Panama|N|1|Le chapeau « panama » vient en fait d’Équateur.
+CU|Cuba|La Havane|N|1|Vue du ciel, elle ressemble à un crocodile : c’est un de ses surnoms.
+JM|la Jamaïque|Kingston|N|1|Son drapeau est le seul au monde sans bleu, ni blanc, ni rouge.
+HT|Haïti|Port-au-Prince|N|1|En 1804, première république née d’une révolte d’esclaves.
+DO|la République dominicaine|Saint-Domingue|N|1|Son drapeau porte une petite Bible en son centre.
+BS|les Bahamas|Nassau|N|2|On y nage avec des cochons sauvages, à Big Major Cay.
+BB|la Barbade|Bridgetown|N|3|C’est l’île de Rihanna, qui y est héroïne nationale.
+TT|Trinité-et-Tobago|Port-d’Espagne|N|3|C’est là qu’est né le steel drum, tambour fait dans un bidon.
+DM|la Dominique|Roseau|N|3|Le perroquet de son drapeau n’existe que sur cette île.
+LC|Sainte-Lucie|Castries|N|3|Son nom vient d’une femme, sainte Lucie : un cas très rare pour un pays.
+VC|Saint-Vincent-et-les-Grenadines|Kingstown|N|3|Des scènes de Pirates des Caraïbes y ont été tournées.
+GD|la Grenade|Saint-Georges|N|3|Une noix de muscade figure sur son drapeau.
+AG|Antigua-et-Barbuda|Saint John’s|N|3|On dit qu’elle a 365 plages, une par jour.
+KN|Saint-Christophe-et-Niévès|Basseterre|N|3|C’est le plus petit pays d’Amérique.
+CO|la Colombie|Bogota|L|1|C’est le pays qui a le plus d’espèces d’oiseaux.
+VE|le Venezuela|Caracas|L|1|Le Salto Ángel, plus haute chute d’eau du monde, fait 979 m.
+GY|le Guyana|Georgetown|L|3|C’est le seul pays d’Amérique du Sud dont la langue officielle est l’anglais.
+SR|le Suriname|Paramaribo|L|3|On y parle néerlandais.
+EC|l’Équateur|Quito|L|2|Les îles Galápagos lui appartiennent.
+PE|le Pérou|Lima|L|1|On y cultive plus de 3 000 variétés de pommes de terre.
+BR|le Brésil|Brasilia|L|1|Il touche tous les pays d’Amérique du Sud, sauf deux.
+BO|la Bolivie|Sucre|L|2|Sucre est la capitale sur le papier. Le gouvernement est à La Paz.
+PY|le Paraguay|Asuncion|L|2|Son drapeau a deux faces différentes.
+UY|l’Uruguay|Montevideo|L|2|Il a accueilli et gagné la première Coupe du monde de foot, en 1930.
+AR|l’Argentine|Buenos Aires|L|1|Son nom vient du latin argentum, l’argent.
+CL|le Chili|Santiago|L|1|Il fait plus de 4 200 km de long, pour environ 180 km de large.
+AU|l’Australie|Canberra|O|1|Elle a perdu une guerre contre des oiseaux : les émeus, en 1932.
+NZ|la Nouvelle-Zélande|Wellington|O|1|Premier pays à donner le droit de vote aux femmes, en 1893.
+PG|la Papouasie-Nouvelle-Guinée|Port Moresby|O|2|On y parle plus de 800 langues : record du monde.
+FJ|les Fidji|Suva|O|2|Elles ont gagné l’or olympique du rugby à 7 en 2016 et en 2021.
+SB|les Îles Salomon|Honiara|O|3|Beaucoup d’habitants y sont noirs de peau et blonds de naissance.
+VU|le Vanuatu|Port-Vila|O|3|Le saut à l’élastique s’inspire d’un rite de l’île de Pentecôte.
+WS|les Samoa|Apia|O|3|En 2011, elles ont sauté le 30 décembre pour changer de fuseau.
+TO|les Tonga|Nuku’alofa|O|3|C’est le seul pays du Pacifique qui a encore son propre roi.
+KI|les Kiribati|Tarawa-Sud|O|3|C’est le seul pays présent dans les quatre hémisphères.
+TV|les Tuvalu|Funafuti|O|3|Son nom de domaine, .tv, lui rapporte des millions.
+NR|Nauru|Yaren|O|3|Il s’appelle officiellement Naoero depuis 2026. Il n’a pas de capitale officielle : Yaren en tient lieu.
+PW|les Palaos|Ngerulmud|O|3|On y nage dans un lac rempli de méduses presque inoffensives.
+MH|les Îles Marshall|Majuro|O|3|Le bikini doit son nom à un de ses atolls.
+FM|les États fédérés de Micronésie|Palikir|O|3|À Yap, on utilisait de grosses pierres rondes comme monnaie.

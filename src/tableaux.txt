@@ -1,0 +1,54 @@
+joconde|La Joconde|Léonard de Vinci|vers 1503-1519|.45|.8|.45|Volée en 1911 par un vitrier du Louvre, elle est restée cachée deux ans.
+nuit|La Nuit étoilée|Vincent van Gogh|1889|.9|.14|.24|C’est la vue de sa chambre d’asile, à Saint-Rémy-de-Provence. Le village, lui, est inventé.
+cri|Le Cri|Edvard Munch|1893|.27|.42|.3|Ce n’est pas le personnage qui crie : il se bouche les oreilles.
+perle|La Jeune Fille à la perle|Johannes Vermeer|vers 1665|.6|.56|.22|On ne sait pas qui elle est, et la perle est peut-être en verre ou en métal.
+venus|La Naissance de Vénus|Sandro Botticelli|vers 1485|.45|.8|.32|Vénus sort de la mer déjà adulte, debout sur un coquillage.
+cene|La Cène|Léonard de Vinci|vers 1495-1498|.5|.45|.18|C’est une peinture murale, à Milan. Une porte percée plus tard a coupé les pieds de Jésus.
+adam|La Création d’Adam|Michel-Ange|vers 1511|.44|.38|.17|Elle est au plafond de la chapelle Sixtine. Les deux doigts ne se touchent pas.
+baiser|Le Baiser|Gustav Klimt|1907-1908|.42|.6|.26|Le tableau est couvert de vraies feuilles d’or.
+vague|La Grande Vague de Kanagawa|Hokusai|vers 1831|.65|.7|.2|La petite montagne enneigée, au fond, c’est le mont Fuji.
+liberte|La Liberté guidant le peuple|Eugène Delacroix|1830|.75|.4|.2|Elle parle de la révolution de 1830, pas de celle de 1789.
+radeau|Le Radeau de la Méduse|Théodore Géricault|1819|.72|.18|.2|C’est une histoire vraie : un naufrage de 1816. Une quinzaine de survivants sur environ 150.
+menines|Les Ménines|Diego Velázquez|1656|.46|.72|.2|Le peintre s’est mis dans le tableau. Le roi et la reine sont dans le miroir du fond.
+ronde|La Ronde de nuit|Rembrandt|1642|.52|.58|.24|Elle se passe en plein jour : c’est le vernis qui avait noirci.
+impression|Impression, soleil levant|Claude Monet|1872|.62|.32|.26|C’est ce titre qui a donné son nom à l’impressionnisme.
+galette|Bal du moulin de la Galette|Auguste Renoir|1876|.42|.62|.24|C’était un vrai bal populaire du dimanche, à Montmartre.
+jatte|Un dimanche après-midi à l’île de la Grande Jatte|Georges Seurat|1884-1886|.71|.83|.22|Il est fait de minuscules points de couleur. La dame a un singe en laisse.
+gothic|American Gothic|Grant Wood|1930|.5|.75|.3|Les modèles étaient la sœur du peintre et son dentiste.
+jardin|Le Jardin des délices|Jérôme Bosch|vers 1500|.86|.45|.14|Dans l’enfer de droite, un homme a une partition écrite sur les fesses.
+babel|La Tour de Babel|Pieter Bruegel l’Ancien|1563|.5|.2|.25|Il s’est inspiré du Colisée, qu’il avait vu à Rome.
+athenes|L’École d’Athènes|Raphaël|vers 1510|.5|.52|.13|Au centre, Platon montre le ciel et Aristote la terre.
+arnolfini|Les Époux Arnolfini|Jan van Eyck|1434|.5|.3|.24|Le miroir du fond montre toute la pièce de dos, avec deux autres personnes.
+hermine|La Dame à l’hermine|Léonard de Vinci|vers 1490|.62|.65|.36|C’est la maîtresse du duc de Milan. L’hermine était un de ses emblèmes à lui.
+voyageur|Le Voyageur contemplant une mer de nuages|Caspar David Friedrich|vers 1818|.5|.42|.3|Il est devenu l’image même du romantisme.
+mere|La Mère de Whistler|James Whistler|1871|.6|.5|.24|Le peintre l’avait appelé « Arrangement en gris et noir n° 1 ».
+glaneuses|Des glaneuses|Jean-François Millet|1857|.42|.6|.26|Les glaneuses ramassaient les épis oubliés après la moisson.
+angelus|L’Angélus|Jean-François Millet|vers 1857-1859|.69|.45|.24|Dalí était persuadé qu’un cercueil d’enfant se cachait sous la peinture.
+sacre|Le Sacre de Napoléon|Jacques-Louis David|1805-1807|.6|.66|.16|La mère de Napoléon est peinte au centre. En vrai, elle n’était pas venue.
+alpes|Bonaparte franchissant le Grand-Saint-Bernard|Jacques-Louis David|vers 1801|.5|.25|.36|En vrai, il a passé les Alpes à dos de mule.
+marat|La Mort de Marat|Jacques-Louis David|1793|.7|.55|.3|Marat a été tué dans sa baignoire par Charlotte Corday.
+horaces|Le Serment des Horaces|Jacques-Louis David|1784|.42|.35|.2|Trois frères de Rome jurent de vaincre ou de mourir.
+laitiere|La Laitière|Johannes Vermeer|vers 1658|.36|.56|.28|Une marque de yaourts en a fait son image.
+tournesols|Les Tournesols|Vincent van Gogh|1888|.45|.3|.4|Il en a peint plusieurs versions, pour décorer la chambre de Gauguin.
+chambre|La Chambre à Arles|Vincent van Gogh|1888|.1|.6|.26|Il en existe trois versions, dont une à Paris, au musée d’Orsay.
+cafe|Terrasse du café le soir|Vincent van Gogh|1888|.7|.22|.36|Il y a peint son ciel étoilé un an avant La Nuit étoilée.
+van|Autoportrait|Vincent van Gogh|1889|.5|.35|.5|Il s’est peint plus de 35 fois, souvent faute d’argent pour payer un modèle.
+parapluie|Rue de Paris, temps de pluie|Gustave Caillebotte|1877|.25|.35|.24|On peut encore se tenir à cet endroit : la place de Dublin, à Paris.
+bar|Un bar aux Folies Bergère|Édouard Manet|1882|.72|.72|.2|Le reflet dans le miroir paraît faux. Les experts en débattent encore.
+cartes|Les Joueurs de cartes|Paul Cézanne|vers 1890-1895|.53|.48|.24|Une des versions a été vendue plus de 250 millions de dollars au Qatar.
+cartes2|Chiens jouant au poker|Cassius Coolidge|1894|.5|.75|.3|La série la plus connue a servi à faire de la pub pour des cigares.
+saturne|Saturne dévorant un de ses fils|Francisco de Goya|vers 1819-1823|.45|.22|.5|Il l’avait peint directement sur un mur de sa maison.
+tresmayo|Tres de Mayo|Francisco de Goya|1814|.32|.45|.18|Il montre des Espagnols fusillés par l’armée de Napoléon en 1808.
+ambassadeurs|Les Ambassadeurs|Hans Holbein le Jeune|1533|.48|.88|.36|La forme bizarre au sol est un crâne : il faut regarder de côté pour le voir.
+vertumne|Vertumne|Giuseppe Arcimboldo|vers 1591|.5|.45|.3|C’est le portrait de l’empereur Rodolphe II, en fruits et légumes.
+balancoire|Les Hasards heureux de l’escarpolette|Jean-Honoré Fragonard|vers 1767|.55|.58|.36|La chaussure s’envole. La Reine des neiges, de Disney, lui fait un clin d’œil.
+danse|La Classe de danse|Edgar Degas|vers 1874|.4|.68|.3|Degas a peint ou dessiné environ 1 500 danseuses.
+fifre|Le Fifre|Édouard Manet|1866|.45|.25|.55|Il a été refusé au Salon de 1866 : trop plat, trop simple.
+tahiti|Femmes de Tahiti|Paul Gauguin|1891|.45|.55|.24|Gauguin l’a peint l’année de son arrivée à Tahiti.
+mondrian|Composition en rouge, bleu et jaune|Piet Mondrian|1930|.2|.78|.4|En 1965, Yves Saint Laurent en a fait une robe célèbre.
+rousseau|Surpris !|Henri Rousseau, dit le Douanier|1891|.42|.62|.3|Il n’a jamais vu la jungle : il copiait les plantes du Jardin des plantes.
+nympheas|Nymphéas|Claude Monet|1906|.35|.72|.42|Monet a peint environ 250 tableaux de son bassin, à Giverny.
+meduse|Méduse|Le Caravage|vers 1597|.5|.6|.3|Elle est peinte sur un vrai bouclier.
+printemps|Le Printemps|Sandro Botticelli|vers 1480|.53|.12|.2|On y a compté environ 500 plantes de près de 200 espèces.
+desespere|Le Désespéré|Gustave Courbet|1843-1845|.5|.45|.3|C’est Courbet lui-même, vers 25 ans.
+sixtine|La Madone Sixtine|Raphaël|1512-1513|.5|.94|.42|Les deux angelots du bas sont devenus plus connus que le tableau.

@@ -1,0 +1,360 @@
+## oeuvre
+livre|Les Misérables|Victor Hugo
+livre|Germinal|Émile Zola
+livre|Madame Bovary|Gustave Flaubert
+livre|L’Étranger|Albert Camus
+livre|Le Petit Prince|Saint-Exupéry
+livre|Les Fleurs du mal|Charles Baudelaire
+livre|Les Trois Mousquetaires|Alexandre Dumas
+livre|Le Père Goriot|Honoré de Balzac
+livre|Bel-Ami|Guy de Maupassant
+livre|Le Rouge et le Noir|Stendhal
+livre|Candide|Voltaire
+livre|Don Quichotte|Cervantès
+livre|1984|George Orwell
+livre|Harry Potter|J. K. Rowling
+livre|Le Seigneur des anneaux|J. R. R. Tolkien
+livre|Hamlet|William Shakespeare
+livre|Crime et Châtiment|Dostoïevski
+livre|Guerre et Paix|Léon Tolstoï
+livre|La Métamorphose|Franz Kafka
+livre|Le Vieil Homme et la mer|Ernest Hemingway
+livre|L’Avare|Molière
+livre|Le Cid|Pierre Corneille
+livre|Phèdre|Jean Racine
+livre|Dracula|Bram Stoker
+livre|Frankenstein|Mary Shelley
+livre|Orgueil et Préjugés|Jane Austen
+livre|Le Deuxième Sexe|Simone de Beauvoir
+livre|L’Odyssée|Homère
+film|Titanic|James Cameron
+film|Jurassic Park|Steven Spielberg
+film|Pulp Fiction|Quentin Tarantino
+film|Psychose|Alfred Hitchcock
+film|Inception|Christopher Nolan
+film|Le Voyage de Chihiro|Hayao Miyazaki
+film|Le Parrain|Francis Ford Coppola
+film|Star Wars|George Lucas
+film|Le Grand Bleu|Luc Besson
+film|Intouchables|Nakache et Toledano
+film|Amélie Poulain|Jean-Pierre Jeunet
+film|Shining|Stanley Kubrick
+film|Taxi Driver|Martin Scorsese
+film|La Grande Vadrouille|Gérard Oury
+film|Les Quatre Cents Coups|François Truffaut
+film|À bout de souffle|Jean-Luc Godard
+film|Edward aux mains d’argent|Tim Burton
+film|Parasite|Bong Joon-ho
+art|Guernica|Pablo Picasso
+art|Les Nymphéas|Claude Monet
+art|Le Penseur|Auguste Rodin
+art|Le David de marbre|Michel-Ange
+art|La Persistance de la mémoire|Salvador Dalí
+art|La Trahison des images|René Magritte
+art|Les boîtes de soupe Campbell|Andy Warhol
+art|Le Cri|Edvard Munch
+art|Le Baiser doré|Gustav Klimt
+art|La Joconde|Léonard de Vinci
+art|La Petite Fille au ballon|Banksy
+art|La Naissance de Vénus|Botticelli
+art|Fontaine, un urinoir|Marcel Duchamp
+art|La Sagrada Família|Antoni Gaudí
+art|La pyramide du Louvre|Ieoh Ming Pei
+art|Les Colonnes de Buren|Daniel Buren
+art|La Vague de Kanagawa|Hokusai
+musique|Les Quatre Saisons|Vivaldi
+musique|Le Boléro|Ravel
+musique|Carmen|Bizet
+musique|La Flûte enchantée|Mozart
+musique|L’Ode à la joie|Beethoven
+musique|Le Lac des cygnes|Tchaïkovski
+musique|La Traviata|Verdi
+musique|Bohemian Rhapsody|Queen
+musique|Thriller|Michael Jackson
+musique|Imagine|John Lennon
+musique|Ne me quitte pas|Jacques Brel
+musique|La Bohème, la chanson|Charles Aznavour
+musique|La Javanaise|Serge Gainsbourg
+musique|Like a Rolling Stone|Bob Dylan
+musique|Purple Rain|Prince
+musique|No Woman, No Cry|Bob Marley
+musique|Hey Jude|Les Beatles
+musique|Foule sentimentale|Alain Souchon
+invention|L’imprimerie en Europe|Gutenberg
+invention|La dynamite|Alfred Nobel
+invention|Le téléphone|Alexander Graham Bell
+invention|Le paratonnerre|Benjamin Franklin
+invention|La pénicilline|Alexander Fleming
+invention|Le Web|Tim Berners-Lee
+invention|La pile électrique|Alessandro Volta
+invention|L’alphabet pour aveugles|Louis Braille
+invention|La montgolfière|Les frères Montgolfier
+invention|Le cinématographe|Les frères Lumière
+invention|La pasteurisation|Louis Pasteur
+invention|La théorie de la relativité|Albert Einstein
+invention|La gravitation universelle|Isaac Newton
+invention|Le tableau périodique|Dmitri Mendeleïev
+invention|Le Rubik’s Cube|Ernő Rubik
+invention|La carte à puce|Roland Moreno
+invention|La radioactivité|Henri Becquerel
+invention|La machine à calculer|Blaise Pascal
+## roi
+France|François Ier|1515|Il a fait venir Léonard de Vinci en France.
+France|Henri II|1547|Il est mort d’une lance dans l’œil pendant un tournoi.
+France|François II|1559|Roi à 15 ans, mort à 16. Il était marié à Marie Stuart.
+France|Charles IX|1560|C’est lui qui a fait commencer l’année le 1er janvier.
+France|Henri III|1574|Il avait d’abord été élu roi de Pologne.
+France|Henri IV|1589|On lui doit l’idée de la poule au pot du dimanche.
+France|Louis XIII|1610|Son ministre était Richelieu.
+France|Louis XIV|1643|72 ans de règne : le record.
+France|Louis XV|1715|C’était l’arrière-petit-fils de Louis XIV.
+France|Louis XVI|1774|Il était passionné de serrurerie et de géographie.
+France|Napoléon Ier|1804|Il a créé les lycées et la Légion d’honneur.
+France|Louis XVIII|1814|C’était un frère de Louis XVI. Louis XVII, un enfant, n’a jamais régné.
+France|Charles X|1824|Dernier roi sacré à Reims.
+France|Louis-Philippe|1830|On l’appelait roi des Français, et on le dessinait en poire.
+France|Napoléon III|1852|Premier président de la République, puis dernier empereur.
+Ve République|Charles de Gaulle|1959|Il démissionne en 1969 après un référendum perdu.
+Ve République|Georges Pompidou|1969|Il est mort pendant son mandat, en 1974.
+Ve République|Valéry Giscard d’Estaing|1974|Il a fait passer la majorité de 21 à 18 ans.
+Ve République|François Mitterrand|1981|14 ans à l’Élysée : le record de la Ve République.
+Ve République|Jacques Chirac|1995|Il est l’auteur du passage de 7 à 5 ans du mandat, par référendum.
+Ve République|Nicolas Sarkozy|2007|Il s’est marié pendant son mandat.
+Ve République|François Hollande|2012|Le premier président en exercice à ne pas se représenter.
+Ve République|Emmanuel Macron|2017|Élu à 39 ans : le plus jeune président français.
+États-Unis|Franklin D. Roosevelt|1933|Le seul élu quatre fois.
+États-Unis|Harry Truman|1945|Il a décidé des bombes atomiques sur le Japon.
+États-Unis|Dwight Eisenhower|1953|Il commandait les Alliés le jour du Débarquement.
+États-Unis|John F. Kennedy|1961|Le plus jeune président élu, à 43 ans.
+États-Unis|Lyndon B. Johnson|1963|Il a prêté serment dans un avion.
+États-Unis|Richard Nixon|1969|Le seul à avoir démissionné, après le Watergate.
+États-Unis|Gerald Ford|1974|Jamais élu, ni président ni vice-président.
+États-Unis|Jimmy Carter|1977|Il a vécu 100 ans.
+États-Unis|Ronald Reagan|1981|Il avait été acteur à Hollywood.
+États-Unis|George H. W. Bush|1989|Le père de l’autre président Bush.
+États-Unis|Bill Clinton|1993|Il jouait du saxophone.
+États-Unis|George W. Bush|2001|Il était dans une école primaire le 11 septembre.
+États-Unis|Barack Obama|2009|Il est né à Hawaï.
+## notes
+La 5e Symphonie|Beethoven|200|r/.5 G4/.5 G4/.5 G4/.5 Eb4/2 r/.5 F4/.5 F4/.5 F4/.5 D4/3|On a surnommé ces quatre notes « le destin frappe à la porte ».
+L’Ode à la joie|Beethoven|125|E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4/1.5 D4/.5 D4/2|C’est l’hymne européen.
+La Lettre à Élise|Beethoven|140|E5/.5 D#5/.5 E5/.5 D#5/.5 E5/.5 B4/.5 D5/.5 C5/.5 A4/1.5 C4/.5 E4/.5 A4/.5 B4/1.5 E4/.5 G#4/.5 B4/.5 C5/1.5|On ne sait pas vraiment qui était Élise.
+Une petite musique de nuit|Mozart|140|G4 r/.5 D4/.5 G4 r/.5 D4/.5 G4/.5 D4/.5 G4/.5 B4/.5 D5/2 C5 r/.5 A4/.5 C5 r/.5 A4/.5 C5/.5 A4/.5 F#4/.5 A4/.5 D4/2|Il l’a écrite en même temps que l’opéra Don Giovanni.
+La Marche turque|Mozart|120|B4/.25 A4/.25 G#4/.25 A4/.25 C5 D5/.25 C5/.25 B4/.25 C5/.25 E5 F5/.25 E5/.25 D#5/.25 E5/.25 B5/.25 A5/.25 G#5/.25 A5/.25 B5/.25 A5/.25 G#5/.25 A5/.25 C6/1.5|Les fanfares turques étaient à la mode à Vienne.
+La 40e Symphonie|Mozart|200|Eb5/.5 D5/.5 D5 Eb5/.5 D5/.5 D5 Eb5/.5 D5/.5 D5 Bb5/2 Bb5/.5 A5/.5 G5 G5/.5 F5/.5 Eb5 Eb5/.5 D5/.5 C5 C5|Il l’a écrite en quelques semaines, à l’été 1788.
+Le Beau Danube bleu|Johann Strauss fils|170|D4 D4 F#4 A4 A4 A5 A5 r F#5 F#5 r D4 D4 F#4 A4 A4 A5 A5 r G5 G5/2|On l’entend dans le film 2001, l’Odyssée de l’espace.
+L’air du toréador, dans Carmen|Georges Bizet|110|C5 D5/.75 C5/.25 A4 A4 A4/.75 G4/.25 A4/.75 Bb4/.25 A4/2 Bb4 G4/.75 C5/.25 A4/2 F4 D4/.75 G4/.25 C4/2|Carmen a été mal reçue. Bizet est mort trois mois après.
+Le Printemps, des Quatre Saisons|Antonio Vivaldi|105|C5/.5 E5/.5 E5/.5 E5/.5 D5/.25 C5/.25 G5/1.5 G5/.25 F5/.25 E5/.5 E5/.5 E5/.5 D5/.25 C5/.25 G5/1.5 G5/.25 F5/.25 E5/.5 F5/.25 G5/.25 F5/.5 E5/.5 D5|Vivaldi était prêtre. On l’appelait « le prêtre roux ».
+Guillaume Tell, l’ouverture|Gioachino Rossini|140|G4/.25 G4/.25 G4/.5 G4/.25 G4/.25 G4/.5 G4/.25 G4/.25 C5/.5 D5/.5 E5/.5 G4/.25 G4/.25 G4/.5 G4/.25 G4/.25 C5/.5 E5/.25 E5/.25 D5/.5 B4/.5 G4|Rossini a arrêté l’opéra à 37 ans. Il adorait cuisiner.
+Toccata et fugue en ré mineur|Jean-Sébastien Bach|80|A5/.25 G5/.25 A5/2 r/.5 G5/.25 F5/.25 E5/.25 D5/.25 C#5 D5/2 r A4/.25 G4/.25 A4/2 r/.5 E4/.5 F4/.5 C#4/.5 D4/2|C’est devenu la musique des films de vampires.
+La 1re Suite pour violoncelle|Jean-Sébastien Bach|78|G3/.25 D4/.25 B4/.25 A4/.25 B4/.25 D4/.25 B4/.25 D4/.25 G3/.25 D4/.25 B4/.25 A4/.25 B4/.25 D4/.25 B4/.25 D4/.25 G3/.25 E4/.25 C5/.25 B4/.25 C5/.25 E4/.25 C5/.25 E4/.25 G3/.25 E4/.25 C5/.25 B4/.25 C5/.25 E4/.25 C5/.25 E4/.25 G3|Elles étaient presque oubliées avant Pablo Casals.
+Le Boléro|Maurice Ravel|72|C5/1.5 B4/.25 C5/.25 D5/.25 C5/.25 B4/.25 A4/.25 C5/.5 C5/.25 A4/.25 C5/1.25 B4/.25 C5/.25 A4/.25 G4/.25 E4/.25 F4/.25 G4/2|La caisse claire y répète le même rythme pendant tout le morceau.
+Dans l’antre du roi de la montagne|Edvard Grieg|150|B3/.5 C#4/.5 D4/.5 E4/.5 F#4/.5 D4/.5 F#4 F4/.5 C#4/.5 F4 E4/.5 C4/.5 E4 B3/.5 C#4/.5 D4/.5 E4/.5 F#4/.5 D4/.5 F#4/.5 B4/.5 A4/.5 F#4/.5 D4/.5 F#4/.5 A4/2|Dans l’histoire, Peer Gynt est poursuivi par des trolls.
+Au matin, de Peer Gynt|Edvard Grieg|95|G5/.5 E5/.5 D5/.5 C5/.5 D5/.5 E5/.5 G5/.5 E5/.5 D5/.5 C5/.5 D5/.25 E5/.25 D5/.25 E5/.25 G5/.5 E5/.5 G5/.5 A5/.5 E5/.5 A5/.5 G5/.5 E5/.5 D5/.5 C5/1.5|Le soleil se lève sur le désert marocain, pas sur la Norvège.
+Le Lac des cygnes|Piotr Tchaïkovski|100|F#5/2 B4/.5 C#5/.5 D5/.5 E5/.5 F#5/1.5 D5/.5 F#5/1.5 D5/.5 F#5/1.5 B4/.5 D5/.5 B4/.5 G4/.5 D5/.5 B4/2|À sa création, en 1877, ce fut un échec.
+Casse-Noisette, la fée Dragée|Piotr Tchaïkovski|100|G5/.25 E5/.25 G5/.5 F#5/.5 D#5/.5 E5/.5 D5/.25 D5/.25 D5/.5 C#5/.25 C#5/.25 C#5/.5 C5/.25 C5/.25 C5/.5 B4/.25 E5/.25 C5/.25 E5/.25 B4|Il y a caché un instrument alors tout nouveau : le célesta.
+La Marche nuptiale|Felix Mendelssohn|130|C5/.33 C5/.33 C5/.34 C6/2 B5/1.5 F#5/.5 A5 G5 F5 D5 C5/2|Elle vient d’une pièce de Shakespeare, Le Songe d’une nuit d’été.
+La Marseillaise|Rouget de Lisle|115|D4/.25 D4/.75 D4/.25 G4 G4 A4 A4 D5/1.5 B4/.5 G4/.75 G4/.25 B4/.75 G4/.25 E4 C5/2 A4/.75 F#4/.25 G4/2|Elle a été écrite à Strasbourg, pas à Marseille.
+Le French cancan, d’Orphée aux Enfers|Jacques Offenbach|170|C5/2 D5/.5 F5/.5 E5/.5 D5/.5 G5 G5 G5/.5 A5/.5 E5/.5 F5/.5 D5 D5 D5/.5 F5/.5 E5/.5 D5/.5 C5/.5 C6/.5 B5/.5 A5/.5 G5/.5 F5/.5 E5/.5 D5/.5 C5|Dans l’opéra, ce sont les dieux qui font la fête aux Enfers.
+La Berceuse|Johannes Brahms|85|E4/.5 E4/.5 G4/2 E4/.5 E4/.5 G4/2 E4/.5 G4/.5 C5 B4 A4 A4 G4/2|Il l’a écrite pour l’enfant d’une ancienne amoureuse.
+Le Canon|Johann Pachelbel|80|F#5 E5 D5 C#5 B4 A4 B4 C#5 D5 C#5 B4 A4 G4 F#4 G4 E4 D4/2|Ses accords reviennent dans des dizaines de chansons pop.
+La donna è mobile|Giuseppe Verdi|150|E5/.75 E5/.75 E5/.75 G5/.6 F5/.15 D5/1.5 D5/.75 D5/.75 D5/.75 F5/.6 E5/.15 C5/1.5|Verdi l’a cachée jusqu’à la première, sûr que tout Venise la sifflerait.
+La Chevauchée des Walkyries|Richard Wagner|135|B4/.75 F#4/.25 B4/.5 D5/1.5 B4/1.5 D5/.75 B4/.25 D5/.5 F#5/1.5 D5/1.5 F#5/.75 D5/.25 F#5/.5 A5/1.5 A4/1.5 D5/.75 A4/.25 D5/.5 F#5/3|C’est la musique des hélicoptères dans Apocalypse Now.
+La Symphonie du Nouveau Monde|Antonín Dvořák|80|E4/1.5 G4/.5 G4/2 E4/1.5 D4/.5 C4/2 D4 E4 G4 E4 D4/3|Neil Armstrong en a emporté un enregistrement vers la Lune.
+La Marche funèbre|Frédéric Chopin|60|Bb4 Bb4/.75 Bb4/.25 Bb4 Db5/.75 C5/.25 C5/.75 Bb4/.25 Bb4/.75 A4/.25 Bb4/2|On l’a jouée à son propre enterrement.
+La Gymnopédie n° 1|Erik Satie|85|r F#5 A5 G5 F#5 C#5 B4 C#5 D5 A4/3|Satie ne mangeait, disait-il, que des aliments blancs.
+Ainsi parlait Zarathoustra|Richard Strauss|95|C4/3 G4/3 C5/4 E5/.25 Eb5/4|C’est l’ouverture de 2001, l’Odyssée de l’espace.
+The Entertainer|Scott Joplin|95|D5/.25 D#5/.25 E5/.25 C6/.5 E5/.25 C6/.5 E5/.25 C6/1.5 C6/.25 D6/.25 D#6/.25 E6/.25 C6/.25 D6/.25 E6/.5 B5/.25 D6/.5 C6|C’est du ragtime. Beaucoup l’ont connu avec le film L’Arnaque.
+Korobeïniki, l’air de Tetris|Chanson populaire russe|150|E5 B4/.5 C5/.5 D5 C5/.5 B4/.5 A4 A4/.5 C5/.5 E5 D5/.5 C5/.5 B4/1.5 C5/.5 D5 E5 C5 A4 A4/2|La chanson parle d’un marchand ambulant.
+Au clair de la lune|Chanson populaire française|120|C4 C4 C4 D4 E4/2 D4/2 C4 E4 D4 D4 C4/3|C’est l’une des toutes premières voix enregistrées, en 1860.
+Vive le vent (Jingle Bells)|James Pierpont|180|E4 E4 E4/2 E4 E4 E4/2 E4 G4 C4/1.5 D4/.5 E4/4|La version d’origine ne parle pas du tout de Noël.
+Douce nuit|Franz Xaver Gruber|100|G4/.75 A4/.25 G4/.5 E4/1.5 G4/.75 A4/.25 G4/.5 E4/1.5 D5 D5/.5 B4/1.5 C5 C5/.5 G4/1.5|Elle a été chantée la première fois en 1818, avec une guitare.
+## comp
+hauteur|la tour Eiffel|330|m
+hauteur|le Burj Khalifa|828|m
+hauteur|l’Arc de Triomphe|50|m
+hauteur|la tour de Pise|56|m
+hauteur|Big Ben|96|m
+hauteur|la grande pyramide de Khéops|138|m
+hauteur|l’Empire State Building avec antenne|443|m
+hauteur|la tour Montparnasse|210|m
+hauteur|le Christ de Rio avec son socle|38|m
+hauteur|la Statue de la Liberté avec son socle|93|m
+hauteur|le viaduc de Millau|343|m
+hauteur|la dune du Pilat|102|m
+hauteur|le puy de Dôme|1465|m
+hauteur|le Mont-Blanc|4807|m
+hauteur|l’Everest|8849|m
+hauteur|le Kilimandjaro|5895|m
+hauteur|le mont Fuji|3776|m
+hauteur|l’Etna|3400|m
+hauteur|le K2|8611|m
+poids|un chat|4.5|kg
+poids|un lion|190|kg
+poids|un éléphant d’Afrique|6000|kg
+poids|une baleine bleue|150000|kg
+poids|un cheval|500|kg
+poids|une girafe|1100|kg
+poids|un hippopotame|2000|kg
+poids|un panda|110|kg
+poids|un loup|40|kg
+poids|une vache|700|kg
+poids|un gorille|160|kg
+poids|un ours polaire|450|kg
+poids|une autruche|130|kg
+poids|un kangourou roux|85|kg
+poids|un renard|7|kg
+poids|un hérisson|0.8|kg
+poids|un rhinocéros blanc|2300|kg
+poids|une orque|5000|kg
+vitesse|un guépard|110|km/h
+vitesse|Usain Bolt|44|km/h
+vitesse|un TGV en service|320|km/h
+vitesse|un avion de ligne|900|km/h
+vitesse|une autruche|70|km/h
+vitesse|un faucon pèlerin en piqué|350|km/h
+vitesse|un chat à fond|48|km/h
+vitesse|le son dans l’air|1235|km/h
+vitesse|un cheval au galop|60|km/h
+vitesse|la Station spatiale|27600|km/h
+vitesse|un marathonien champion|21|km/h
+vitesse|un lièvre|75|km/h
+vitesse|un requin mako|56|km/h
+vitesse|une abeille|25|km/h
+durée de vie|un chat|15|ans
+durée de vie|une souris|2|ans
+durée de vie|un éléphant|65|ans
+durée de vie|un cheval|28|ans
+durée de vie|une tortue géante|150|ans
+durée de vie|un chien|12|ans
+durée de vie|un requin du Groenland|270|ans
+durée de vie|une baleine boréale|200|ans
+durée de vie|un lapin|9|ans
+durée de vie|un hamster|2.5|ans
+durée de vie|un perroquet gris|50|ans
+durée de vie|une poule|7|ans
+longueur|la Seine|775|km
+longueur|la Loire|1006|km
+longueur|le Nil|6650|km
+longueur|le Danube|2850|km
+longueur|le Rhin|1230|km
+longueur|le Rhône|812|km
+longueur|la Garonne|647|km
+longueur|la Volga|3530|km
+longueur|le Mississippi|3770|km
+longueur|le Congo|4700|km
+longueur|la Tamise|346|km
+longueur|le Gange|2500|km
+## asc
+1|Quelle est la capitale de l’Italie ?|Rome|Milan|Venise|Naples|Milan est plus riche, Venise plus photographiée, mais c’est bien Rome.
+1|Combien de côtés a un triangle ?|3|4|5|6|Et ses trois angles font toujours 180°.
+1|Quel animal fait « meuh » ?|La vache|Le mouton|Le cheval|Le canard|L’accent régional des vaches, lui, était surtout un coup de pub de fromagers anglais.
+1|Dans quel pays est la tour de Pise ?|En Italie|En Grèce|En Espagne|Au Portugal|Elle penche d’environ 4 degrés.
+1|Quelle couleur obtient-on avec du bleu et du jaune ?|Du vert|Du violet|De l’orange|Du marron|En peinture, oui. Avec des lumières, c’est une autre histoire.
+1|Combien de jours dans une année bissextile ?|366|365|364|360|Le 29 février revient presque tous les quatre ans.
+1|Qui a écrit Le Petit Prince ?|Saint-Exupéry|Victor Hugo|Jules Verne|Molière|Il a aussi fait les dessins.
+1|Quel est le plus grand océan ?|Le Pacifique|L’Atlantique|L’Indien|L’Arctique|Il est plus grand que toutes les terres réunies.
+1|Quel fruit donne le vin ?|Le raisin|La pomme|La prune|La cerise|La pomme donne le cidre.
+1|Combien de joueurs dans une équipe de foot sur le terrain ?|11|10|12|9|Au rugby à XV, ils sont 15, sans surprise.
+1|Quelle planète habite-t-on ?|La Terre|Mars|Vénus|Jupiter|Tu l’avais, celle-là.
+1|Quel est le contraire de « ancien » ?|Moderne|Antique|Vieux|Usé|Antique, vieux et usé vont plutôt dans le même sens.
+1|Quelle langue parle-t-on au Brésil ?|Le portugais|L’espagnol|Le brésilien|L’italien|Il y a vingt fois plus de Brésiliens que de Portugais.
+1|Quel métal est attiré par un aimant ?|Le fer|L’or|Le cuivre|L’aluminium|Le nickel et le cobalt aussi.
+1|Combien font 7 fois 8 ?|56|54|64|49|5, 6, 7, 8 : 56 = 7 × 8. Pratique à retenir.
+2|Quelle est la capitale de l’Australie ?|Canberra|Sydney|Melbourne|Perth|Construite exprès pour ne fâcher ni Sydney ni Melbourne.
+2|Qui a peint La Joconde ?|Léonard de Vinci|Michel-Ange|Raphaël|Botticelli|Elle mesure seulement 77 cm sur 53.
+2|En quelle année a commencé la Révolution française ?|1789|1799|1776|1815|La République, elle, n’arrive qu’en 1792.
+2|Quel gaz respire-t-on le plus ?|L’azote|L’oxygène|Le gaz carbonique|L’hydrogène|78 % de l’air. L’oxygène ne fait que 21 %.
+2|Quel est le plus long fleuve de France ?|La Loire|La Seine|Le Rhône|La Garonne|1 006 km.
+2|Qui a écrit Les Misérables ?|Victor Hugo|Émile Zola|Balzac|Flaubert|Une de ses phrases fait plus de 800 mots.
+2|Dans quelle ville est né Mozart ?|Salzbourg|Vienne|Berlin|Prague|On y vend des Mozartkugeln, des chocolats à son effigie.
+2|Quelle est la monnaie du Japon ?|Le yen|Le yuan|Le won|Le baht|Le yuan est chinois, le won coréen, le baht thaïlandais.
+2|Combien de cordes a un violon ?|4|6|5|3|Sol, ré, la, mi.
+2|Quel est le plus petit pays du monde ?|Le Vatican|Monaco|Saint-Marin|Nauru|0,44 km².
+2|Quel dieu grec lance la foudre ?|Zeus|Poséidon|Hadès|Arès|Chez les Romains, il s’appelle Jupiter.
+2|Quel os est le plus long du corps ?|Le fémur|Le tibia|L’humérus|La colonne|Environ un quart de ta taille.
+2|Quel sport se joue à Roland-Garros ?|Le tennis|Le golf|Le rugby|L’escrime|Roland Garros était un aviateur, pas un tennisman.
+2|Qui a découvert la pénicilline ?|Alexander Fleming|Louis Pasteur|Marie Curie|Robert Koch|Par accident, en 1928.
+2|Quel est le symbole chimique de l’or ?|Au|Or|Ag|Go|Ag, c’est l’argent.
+3|Quel pays a offert la Statue de la Liberté ?|La France|Le Royaume-Uni|L’Italie|L’Allemagne|Une petite sœur se dresse à Paris, sur l’île aux Cygnes.
+3|Quelle mer borde la Bulgarie ?|La mer Noire|La mer Adriatique|La mer Égée|La mer Baltique|Elle la partage avec cinq autres pays.
+3|Qui était le premier roi des Francs baptisé ?|Clovis|Charlemagne|Dagobert|Pépin le Bref|À Reims, d’où les sacres suivants.
+3|Que mesure l’échelle de Richter ?|Les séismes|Le vent|La chaleur des piments|Les avalanches|Pour les piments, c’est l’échelle de Scoville.
+3|Quel philosophe a dit « Je pense, donc je suis » ?|Descartes|Pascal|Kant|Rousseau|En 1637, et d’abord en français.
+3|Quelle est la capitale du Canada ?|Ottawa|Toronto|Montréal|Vancouver|C’est la reine Victoria qui l’a choisie.
+3|Quel organe produit l’insuline ?|Le pancréas|Le foie|Les reins|La rate|Le diabète vient d’un problème de ce côté-là.
+3|Dans quelle ville se trouve le musée du Prado ?|Madrid|Barcelone|Séville|Lisbonne|On y voit Les Ménines.
+3|Quel roi a signé l’édit de Nantes ?|Henri IV|Louis XIV|François Ier|Henri III|Louis XIV l’a annulé en 1685.
+3|Quel est l’animal national de l’Écosse ?|La licorne|Le mouton|Le cerf|Le chardon|Oui, un animal qui n’existe pas.
+3|Combien de temps dure un mandat présidentiel en France ?|5 ans|7 ans|4 ans|6 ans|C’était 7 ans avant la réforme votée en 2000.
+3|Dans quel pays est né le sushi moderne ?|Au Japon|En Chine|En Corée|En Thaïlande|Son ancêtre, du poisson conservé dans du riz, vient d’Asie du Sud-Est.
+3|Quelle est la racine carrée de 144 ?|12|14|11|16|12 fois 12.
+3|Qui a composé Les Quatre Saisons ?|Vivaldi|Bach|Mozart|Haendel|Il a écrit environ 500 concertos.
+3|Quel désert est au sud de la Mongolie ?|Le Gobi|Le Sahara|Le Kalahari|L’Atacama|On y a trouvé les premiers œufs de dinosaures reconnus.
+4|Quel pays a le plus de volcans actifs ou récents, avec les États-Unis ?|L’Indonésie|L’Islande|L’Italie|Le Chili|Le Krakatoa en fait partie.
+4|En quelle année la peine de mort a-t-elle été abolie en France ?|1981|1968|1974|1991|La loi est portée par Robert Badinter.
+4|Qui a peint Guernica ?|Picasso|Dalí|Miró|Goya|C’est une réponse au bombardement de la ville en 1937.
+4|Quelle est la capitale de la Turquie ?|Ankara|Istanbul|Izmir|Antalya|Depuis 1923.
+3|Comment s’appelle le cheval de Lucky Luke ?|Jolly Jumper|Silver|Rantanplan|Tornado|Rantanplan, c’est le chien. Tornado, le cheval de Zorro.
+4|Quel traité a créé l’Union européenne ?|Maastricht|Rome|Lisbonne|Versailles|Signé en 1992. Celui de Rome, en 1957, créait la CEE.
+4|De quelle couleur est la boîte noire d’un avion ?|Orange|Noire|Rouge|Jaune|Pour la retrouver facilement.
+4|Quel peuple a construit le Machu Picchu ?|Les Incas|Les Mayas|Les Aztèques|Les Olmèques|Au Pérou, à 2 430 m d’altitude.
+4|Quel écrivain a refusé le prix Nobel en 1964 ?|Jean-Paul Sartre|Albert Camus|André Gide|Marcel Proust|Camus, lui, l’avait accepté en 1957.
+4|Quelle est la plus grande île du monde ?|Le Groenland|Madagascar|Bornéo|La Nouvelle-Guinée|L’Australie est comptée comme un continent.
+4|Que veut dire « UNESCO », le U ?|United|Universal|Union|Unique|Nations unies pour l’éducation, la science et la culture.
+4|Quelle reine a été guillotinée en 1793 ?|Marie-Antoinette|Marie Stuart|Anne Boleyn|Catherine de Médicis|Marie Stuart et Anne Boleyn ont été décapitées aussi, mais bien plus tôt et en Angleterre.
+4|Quel instrument mesure la pression de l’air ?|Le baromètre|Le thermomètre|L’anémomètre|L’hygromètre|L’anémomètre mesure le vent, l’hygromètre l’humidité.
+4|Dans quelle ville a été signé l’armistice du 11 novembre 1918 ?|Compiègne|Versailles|Verdun|Reims|En forêt de Compiègne, dans un wagon, près de Rethondes.
+4|Quel empereur aurait joué de la musique pendant l’incendie de Rome ?|Néron|Caligula|Auguste|Trajan|C’est sans doute faux : il n’était pas à Rome quand il a commencé.
+5|Quel est le seul nombre premier pair ?|2|0|4|1|Tous les autres nombres pairs se divisent par 2.
+5|Quelle est la capitale du Kazakhstan ?|Astana|Almaty|Tachkent|Bichkek|Elle s’est appelée Noursoultan de 2019 à 2022.
+5|Quel peintre s’est coupé l’oreille ?|Van Gogh|Gauguin|Munch|Cézanne|En décembre 1888, à Arles, après une dispute avec Gauguin.
+5|Quel est le point le plus profond des océans ?|La fosse des Mariannes|La fosse de Porto Rico|La fosse de Java|La fosse du Japon|Presque 11 km.
+5|Quel scientifique a donné son nom à l’unité de force ?|Newton|Joule|Pascal|Watt|Une pomme pèse environ un newton. Ça tombe bien.
+5|Quelle dynastie régnait en Russie jusqu’en 1917 ?|Les Romanov|Les Habsbourg|Les Bourbons|Les Windsor|Elle régnait depuis 1613.
+5|Quelle épice est la plus chère au monde ?|Le safran|La vanille|La cardamome|La cannelle|Il faut environ 150 000 fleurs pour un kilo.
+5|Quel est le plus grand désert chaud du monde ?|Le Sahara|Le Kalahari|Le Gobi|Le désert d’Arabie|Il est presque aussi grand que les États-Unis.
+5|Qui a écrit Le Prince, au XVIe siècle ?|Machiavel|Dante|Érasme|Montaigne|Il a donné l’adjectif machiavélique.
+5|Dans quel pays se trouve Tombouctou ?|Au Mali|Au Niger|En Mauritanie|Au Tchad|C’était une grande ville de savants et de manuscrits.
+5|Combien de vertèbres a-t-on, en comptant celles qui sont soudées ?|33|24|28|40|24 sont mobiles. Les autres sont soudées, dans le sacrum et le coccyx.
+5|Quelle bataille a opposé Octave à Marc Antoine en 31 av. J.-C. ?|Actium|Alésia|Cannes|Zama|Octave devient ensuite Auguste, premier empereur.
+5|Quel pays n’a pas de drapeau rectangulaire ?|Le Népal|Le Bhoutan|Le Sri Lanka|Le Laos|Deux triangles, l’un sur l’autre.
+5|Quelle est la plus petite unité de la matière vivante ?|La cellule|L’atome|Le noyau|La molécule|Tu en as environ 30 000 milliards.
+5|Quel compositeur était sourd quand il a créé sa 9e Symphonie ?|Beethoven|Schubert|Brahms|Haydn|On a dû le tourner vers le public pour qu’il voie les gens applaudir.
+## peins
+FR|v|1,1,1|B,W,R
+IT|v|1,1,1|V,W,R
+BE|v|1,1,1|N,J,R
+DE|h|1,1,1|N,R,J
+IE|v|1,1,1|V,W,O
+NL|h|1,1,1|R,W,B
+RU|h|1,1,1|W,B,R
+HU|h|1,1,1|R,W,V
+BG|h|1,1,1|W,V,R
+EE|h|1,1,1|B,N,W
+LT|h|1,1,1|J,V,R
+AT|h|1,1,1|R,W,R
+PL|h|1,1|W,R
+UA|h|1,1|B,J
+MC|h|1,1|R,W
+RO|v|1,1,1|B,J,R
+PE|v|1,1,1|R,W,R
+NG|v|1,1,1|V,W,V
+CI|v|1,1,1|O,W,V
+ML|v|1,1,1|V,J,R
+GN|v|1,1,1|R,J,V
+GA|h|1,1,1|V,J,B
+YE|h|1,1,1|R,W,N
+AM|h|1,1,1|R,B,O
+CO|h|2,1,1|J,B,R
+MU|h|1,1,1,1|R,B,J,V
+TH|h|1,1,2,1,1|R,W,B,W,R
+CR|h|1,1,2,1,1|B,W,R,W,B
+SE|croix||B,J
+DK|croix||R,W
+FI|croix||W,B
+NO|croix3||R,W,B
+IS|croix3||B,W,R
+JP|rond||W,R
+BD|rond||V,R
+CH|plus||R,W
